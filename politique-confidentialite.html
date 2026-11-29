@@ -41,6 +41,43 @@
     </div>
   </header>
 
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+    <span class="burger__lines" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <div class="menu__inner">
+      <nav class="menu__nav" aria-label="Menu principal">
+        <ol class="menu__list">
+          <li class="menu__item menu__item--1">
+            <a class="menu__link" href="index.html#accompagnements"><span class="menu__num">01</span><span class="menu__label">Mes accompagnements</span></a>
+          </li>
+          <li class="menu__item menu__item--2">
+            <a class="menu__link" href="index.html#vision"><span class="menu__num">02</span><span class="menu__label">Ce que je défends</span></a>
+          </li>
+          <li class="menu__item menu__item--3">
+            <a class="menu__link" href="index.html#retours"><span class="menu__num">03</span><span class="menu__label">Leurs retours sur mon travail</span></a>
+          </li>
+          <li class="menu__item menu__item--4">
+            <a class="menu__link" href="a-propos.html"><span class="menu__num">04</span><span class="menu__label">Un peu plus sur moi</span></a>
+          </li>
+          <li class="menu__item menu__item--5">
+            <a class="menu__link" href="index.html#rendez-vous"><span class="menu__num">05</span><span class="menu__label">Parlons de ton média <span class="menu__sublabel">(prise de rendez-vous)</span></span></a>
+          </li>
+
+        </ol>
+      </nav>
+      <aside class="menu__aside" aria-label="Contact">
+        <img class="menu__photo" src="assets/img/menu-portrait.jpg" alt="Portrait de Nouha Smaali" width="280" height="280" loading="lazy">
+        <ul class="socials socials--menu" aria-label="Réseaux">
+          <li><a href="https://substack.com/@nouhasmaali" target="_blank" rel="noopener" aria-label="Substack"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 8.24H1.46V5.41h21.08v2.83zM1.46 10.81V24L12 18.11 22.54 24V10.81H1.46zM22.54 0H1.46v2.84h21.08V0z"/></svg></a></li>
+          <li><a href="mailto:hello@nouhasmaali.com" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 6.6A2.6 2.6 0 0 1 4.6 4h14.8A2.6 2.6 0 0 1 22 6.6v.5l-10 6.3L2 7.1zM2 9.5v7.9A2.6 2.6 0 0 0 4.6 20h14.8a2.6 2.6 0 0 0 2.6-2.6V9.5l-10 6.3z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/nouha-smaali/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
   <main id="contenu">
     <section class="legal-page" aria-labelledby="page-title">
       <div class="container">
@@ -51,54 +88,75 @@
         <h1 class="section-title legal-page__title" id="page-title">Politique de confidentialité</h1>
 
         <div class="legal-page__content">
-          <p>Dernière mise à jour : <time datetime="2026-10-26">26 octobre 2026</time>.</p>
-
           <section aria-labelledby="privacy-controller">
             <h2 id="privacy-controller">1. Qui traite vos données ?</h2>
-            <p>Le responsable du traitement des données collectées dans le cadre de ce site et des demandes adressées à Nouha Smaali est <strong>Nouha Smaali, entrepreneur individuel</strong>, 173 rue de Courcelles, 75017 Paris, France.</p>
-            <p>Pour toute question ou demande concernant vos données, écrivez à <a href="mailto:hello@nouhasmaali.com">hello@nouhasmaali.com</a>. Les informations sur l'entreprise et l'hébergement figurent dans les <a href="mentions-legales.html">mentions légales</a>.</p>
+            <p>Le responsable du traitement de vos données personnelles est <strong>Nouha Smaali, entrepreneuse individuelle</strong>, domiciliée au 173 rue de Courcelles, 75017 Paris, France.</p>
+            <p>Pour toute question concernant vos données, vous pouvez écrire à hello@nouhasmaali.com.</p>
+            <p>Les informations relatives à l'entreprise figurent dans les mentions légales.</p>
           </section>
 
           <section aria-labelledby="privacy-contact">
-            <h2 id="privacy-contact">2. Contacts et rendez-vous</h2>
-            <p>Lorsque vous prenez contact par email ou réservez un rendez-vous, les données traitées sont les coordonnées et les informations que vous communiquez : nom, adresse email, créneau choisi et contenu de votre demande. Les champs nécessaires à la réservation sont indiqués dans Calendly. Sans ces informations, la demande ou la réservation ne peut pas être traitée.</p>
-            <p>Ces données servent à vous répondre, organiser le rendez-vous et étudier votre demande d'accompagnement. Le traitement repose sur les mesures précontractuelles prises à votre demande lorsqu'un accompagnement est envisagé, ou sur l'intérêt légitime à répondre aux autres sollicitations.</p>
-            <p>Les échanges sont conservés le temps nécessaire au traitement et au suivi de votre demande. Si une relation contractuelle commence, les données utiles à cette relation et aux obligations légales sont conservées selon les durées applicables à ces finalités.</p>
+            <h2 id="privacy-contact">2. Les prises de contact et de rendez-vous</h2>
+            <p>Lorsque vous me contactez par email ou réservez un rendez-vous, je traite les informations que vous me communiquez : prénom, nom, adresse email, contenu de votre demande et, lors d'une réservation, créneau choisi, degré de priorité et budget envisagé.</p>
+            <p>Ces informations servent à vous répondre, à organiser notre rendez-vous, à comprendre vos besoins et à étudier la possibilité d'un accompagnement. Leur traitement repose sur les mesures précontractuelles prises à votre demande ou sur mon intérêt légitime à répondre aux sollicitations et à assurer leur suivi commercial.</p>
+            <p>Les champs obligatoires sont identifiés dans le formulaire de réservation. Sans ces informations, la réservation ou l'étude de votre demande peut ne pas être possible. Les informations facultatives restent à votre discrétion.</p>
+            <p>Vos données sont conservées pendant la durée nécessaire au traitement de votre demande et, lorsqu'un suivi commercial est justifié, jusqu'à trois ans après leur collecte ou votre dernier contact.</p>
+            <p>Si un accompagnement est engagé, les données nécessaires à sa réalisation sont traitées dans le cadre de l'exécution du contrat. Elles sont conservées pendant la relation contractuelle, puis archivées lorsque cela est nécessaire au respect des obligations légales ou à la défense de droits en justice, dans la limite des délais de prescription applicables. Les documents comptables et les factures sont conservés pendant dix ans au titre des obligations légales.</p>
           </section>
 
           <section aria-labelledby="privacy-calendly">
-            <h2 id="privacy-calendly">3. Le calendrier de réservation</h2>
-            <p>Le calendrier intégré est fourni par <strong>Calendly</strong>. Il se charge lorsque vous approchez de la section de réservation ou cliquez sur un lien qui y conduit. Ce chargement établit une connexion avec Calendly, qui reçoit notamment des informations techniques de connexion. Les informations du formulaire lui sont transmises lorsque vous effectuez une réservation.</p>
-            <p>Calendly gère ses propres préférences de cookies dans le calendrier. Le choix concernant Google Analytics sur ce site ne modifie pas ces préférences. Vous pouvez aussi utiliser le lien de réservation directe ; la politique de Calendly s'applique alors à cette visite.</p>
-            <p>Les traitements, durées de conservation et choix proposés par Calendly sont décrits dans sa <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">politique de confidentialité</a>.</p>
+            <h2 id="privacy-calendly">3. La réservation avec Calendly</h2>
+            <p>Le calendrier de réservation intégré au site est fourni par Calendly. Son chargement entraîne la transmission d'informations techniques, notamment votre adresse IP, à ce prestataire afin de permettre le fonctionnement du service.</p>
+            <p>Calendly intervient pour mon compte dans la gestion des réservations. Il dispose également de son propre bandeau de gestion des cookies et peut, avec votre consentement, utiliser des cookies facultatifs à des fins de personnalisation, d'analyse des interactions et de marketing. Pour ces traitements liés à ses propres traceurs, Calendly agit en tant que responsable de traitement indépendant.</p>
+            <p>Vous pouvez refuser ces cookies sans empêcher la réservation d'un rendez-vous et modifier vos préférences à tout moment depuis les paramètres de confidentialité de Calendly.</p>
+            <p>Les rendez-vous sont synchronisés avec Google Agenda afin de gérer mes disponibilités et d'organiser nos échanges.</p>
+            <p>Pour en savoir plus, consultez la politique de confidentialité de Calendly et les règles de confidentialité de Google.</p>
           </section>
 
           <section aria-labelledby="privacy-cookies">
-            <h2 id="privacy-cookies">4. Mesure d'audience et préférences de cookies</h2>
-            <p><strong>Google Analytics 4 est chargé uniquement après votre acceptation.</strong> Il sert à mesurer la fréquentation et les pages consultées, à partir d'informations de navigation, d'identifiants de cookies et d'informations sur le navigateur et l'appareil. Ce traitement repose sur votre consentement.</p>
-            <p>Google indique une durée par défaut de deux ans pour les cookies <code>_ga</code> et <code>_ga_*</code>. Leur durée effective dépend aussi des réglages du service et des limites du navigateur. La conservation des données dans Analytics est distincte de celle des cookies et dépend des réglages de la propriété. Consultez la <a href="https://support.google.com/analytics/answer/11397207?hl=fr" target="_blank" rel="noopener noreferrer">documentation des cookies Google Analytics</a> et les <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener noreferrer">informations de Google sur les sites partenaires</a>.</p>
-            <p>Votre choix d'acceptation ou de refus est mémorisé dans le stockage local de votre navigateur sous la clé <code>nouha-cookie-consent</code>. Sa validité est de <strong>182 jours, soit environ six mois</strong>, après lesquels le site vous demande à nouveau votre choix. Ce stockage sert à respecter vos préférences.</p>
-            <p>Vous pouvez modifier votre choix à tout moment avec <button type="button" class="link-button" data-cookie-settings>Gérer les cookies</button>. Le refus ou le retrait empêche les nouvelles mesures Google Analytics depuis ce site et supprime ses cookies accessibles au site ; il ne supprime pas automatiquement les données déjà transmises au service.</p>
+            <h2 id="privacy-cookies">4. La mesure d'audience et les cookies</h2>
+            <p>Avec votre consentement, ce site utilise Google Analytics 4 pour mesurer sa fréquentation, comprendre les usages des visiteurs et améliorer son contenu.</p>
+            <p>Cet outil collecte des informations relatives à votre navigation, aux pages consultées, à votre navigateur et à votre appareil, ainsi que des identifiants de cookies. Je l'utilise exclusivement à des fins statistiques, sans ciblage publicitaire ni remarketing.</p>
+            <p>Google Analytics n'est activé qu'après votre consentement. Le délai d'expiration de ses cookies est paramétré sur six mois. La durée de conservation des données relatives aux utilisateurs et aux événements dans Google Analytics est paramétrée sur quatorze mois.</p>
+            <p>Votre choix d'accepter ou de refuser les cookies est mémorisé dans votre navigateur pendant 182 jours, soit environ six mois.</p>
+            <p>Vous pouvez modifier votre choix à tout moment en cliquant sur <strong>« Gérer les cookies »</strong>, en bas de chaque page. Le refus ou le retrait de votre consentement bloque les nouvelles mesures Google Analytics, sans affecter votre accès au site.</p>
+            <p>Les préférences relatives aux cookies de Calendly sont gérées séparément.</p>
+            <p>Pour en savoir plus, consultez les informations de Google sur l'utilisation des données.</p>
           </section>
 
           <section aria-labelledby="privacy-providers">
-            <h2 id="privacy-providers">5. Hébergement, polices et destinataires</h2>
-            <p>Nouha Smaali reçoit les demandes de contact et les informations des rendez-vous qui lui sont adressés. Les prestataires techniques interviennent pour fournir leur service : <strong>Hostinger</strong> pour l'hébergement, <strong>Calendly</strong> pour les réservations et <strong>Google</strong> pour les polices et, lorsque vous l'acceptez, la mesure d'audience.</p>
-            <p>L'hébergement et la sécurité du site nécessitent le traitement d'informations techniques de connexion. Les polices Inter et Literata sont chargées depuis <strong>Google Fonts</strong> à l'ouverture des pages : le navigateur contacte Google pour obtenir ces fichiers et lui transmet notamment l'adresse IP et des informations techniques de requête. Ce chargement est indépendant du choix relatif à Analytics et sert à afficher les textes du site.</p>
-            <p>Pour en savoir plus : <a href="https://www.hostinger.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">politique de confidentialité de Hostinger</a> et <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener noreferrer">confidentialité de Google Fonts</a>.</p>
+            <h2 id="privacy-providers">5. L'hébergement et les destinataires des données</h2>
+            <p>Le site est hébergé par Hostinger, sur des serveurs situés en France, avec des sauvegardes stockées en Lituanie. La messagerie professionnelle est également hébergée par Hostinger.</p>
+            <p>Pour assurer le fonctionnement et la sécurité du site, l'hébergeur traite des données techniques de connexion, notamment l'adresse IP, les pages demandées et les informations relatives au navigateur. Ce traitement repose sur mon intérêt légitime à assurer le bon fonctionnement et la sécurité du site. Les journaux d'accès sont conservés jusqu'à sept jours par Hostinger.</p>
+            <p>Vos données sont accessibles à Nouha Smaali et aux prestataires concernés, dans la mesure nécessaire à leurs services :</p>
+            <ul>
+              <li><strong>Hostinger</strong> : hébergement du site et de la messagerie ;</li>
+              <li><strong>Calendly</strong> : gestion des réservations ;</li>
+              <li><strong>Google</strong> : gestion de l'agenda et, avec votre consentement, mesure d'audience.</li>
+            </ul>
+            <p>L'inscription à la newsletter <em>Le Média à soi</em> s'effectue directement sur Substack, en dehors de ce site.</p>
           </section>
 
           <section aria-labelledby="privacy-transfers">
-            <h2 id="privacy-transfers">6. Services situés hors de l'Union européenne</h2>
-            <p>L'utilisation de certains prestataires, notamment Calendly et Google, peut entraîner un traitement de données hors de l'Union européenne, y compris aux États-Unis. Les pays concernés et les garanties annoncées par ces prestataires sont détaillés dans leurs politiques de confidentialité et documents contractuels, accessibles par les liens ci-dessus.</p>
-            <p>Vous pouvez demander des précisions sur les destinataires et les garanties applicables à vos données en écrivant à <a href="mailto:hello@nouhasmaali.com">hello@nouhasmaali.com</a>.</p>
+            <h2 id="privacy-transfers">6. Les transferts de données hors de l'Union européenne</h2>
+            <p>Certains prestataires, notamment Google et Calendly, peuvent traiter des données en dehors de l'Union européenne, en particulier aux États-Unis.</p>
+            <p>Selon les traitements concernés, les mécanismes de transfert prévus par ces prestataires reposent sur des décisions d'adéquation de la Commission européenne, notamment le cadre de protection des données entre l'Union européenne et les États-Unis (Data Privacy Framework), ou sur des clauses contractuelles types approuvées par la Commission européenne.</p>
+            <p>Les garanties prévues par ces prestataires sont détaillées dans leurs documents respectifs :</p>
+            <ul>
+              <li>Hostinger – Accord relatif au traitement des données ;</li>
+              <li>Calendly – Accord relatif au traitement des données ;</li>
+              <li>Google – Cadres pour le transfert de données.</li>
+            </ul>
+            <p>Vous pouvez demander des précisions ou une copie des garanties applicables en écrivant à hello@nouhasmaali.com.</p>
           </section>
 
           <section aria-labelledby="privacy-rights">
-            <h2 id="privacy-rights">7. Vos droits et vos choix</h2>
-            <p>Selon le traitement et les conditions prévues par la réglementation, vous pouvez demander l'accès, la rectification ou l'effacement de vos données, la limitation de leur traitement, exercer votre droit d'opposition ou demander leur portabilité.</p>
-            <p>Vous pouvez retirer votre consentement à la mesure d'audience à tout moment, sans remettre en cause les traitements effectués avant ce retrait. Pour exercer vos autres droits, contactez <a href="mailto:hello@nouhasmaali.com">hello@nouhasmaali.com</a> en précisant votre demande. Une vérification d'identité peut être nécessaire en cas de doute sur l'identité du demandeur.</p>
-            <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la <a href="https://www.cnil.fr/fr/adresser-une-plainte" target="_blank" rel="noopener noreferrer">Commission nationale de l'informatique et des libertés (CNIL)</a>.</p>
+            <h2 id="privacy-rights">7. Vos droits</h2>
+            <p>Conformément au Règlement général sur la protection des données (RGPD), vous disposez, selon les conditions prévues par la réglementation, des droits d'accès, de rectification, d'effacement, de limitation du traitement, d'opposition et de portabilité de vos données.</p>
+            <p>Vous pouvez retirer votre consentement à tout moment, sans remettre en cause la licéité des traitements effectués avant ce retrait.</p>
+            <p><strong>Vous pouvez vous opposer à tout moment à l'utilisation de vos données à des fins de prospection commerciale.</strong></p>
+            <p>Pour exercer vos droits, écrivez à hello@nouhasmaali.com.</p>
+            <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la Commission nationale de l'informatique et des libertés (CNIL).</p>
           </section>
         </div>
       </div>

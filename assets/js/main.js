@@ -13,10 +13,10 @@
   });
 
   /* ------------------------------------------------------------------
-     Scroll fluide vers une ancre de la page
+     Navigation directe vers une ancre de la page
      ------------------------------------------------------------------ */
   function scrollToTarget(target) {
-    target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    target.scrollIntoView({ behavior: "instant", block: "start" });
     // Déplace le focus pour les lecteurs d'écran / clavier sans re-scroller
     if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
     target.focus({ preventScroll: true });
@@ -26,7 +26,9 @@
     var href = link.getAttribute("href");
     if (!href || href.indexOf("#") === -1) return null;
     var url = new URL(link.href, window.location.href);
-    if (url.pathname !== window.location.pathname) return null;
+    var targetPath = url.pathname.replace(/\/index\.html$/, "/");
+    var currentPath = window.location.pathname.replace(/\/index\.html$/, "/");
+    if (targetPath !== currentPath) return null;
     if (!url.hash || url.hash === "#") return null;
     return document.getElementById(decodeURIComponent(url.hash.slice(1)));
   }
@@ -91,8 +93,7 @@
         e.preventDefault();
         closeMenu(false);
         history.pushState(null, "", "#" + target.id);
-        // on laisse le panneau se refermer avant de défiler
-        setTimeout(function () { scrollToTarget(target); }, reduceMotion ? 0 : 380);
+        scrollToTarget(target);
         if (target.id === "rendez-vous") loadCalendly();
       } else {
         closeMenu(false);
@@ -100,7 +101,7 @@
     });
   }
 
-  /* Liens d'ancre de la page (hors menu) : scroll fluide + chargement Calendly */
+  /* Liens d'ancre de la page (hors menu) : accès direct + chargement Calendly */
   document.addEventListener("click", function (e) {
     var link = e.target.closest("a[href*='#']");
     if (!link || (menu && menu.contains(link))) return;

@@ -37,7 +37,7 @@ Les couleurs sont définies en variables CSS en haut de `assets/css/style.css`
 ## Interactions
 
 - **Tous les boutons « Parlons de ton média » / « Prendre rendez-vous »** pointent
-  vers `#rendez-vous` : scroll fluide jusqu'au Calendly intégré, sans quitter le site.
+  vers `#rendez-vous` : accès direct au Calendly intégré, sans défilement animé.
 - **Carrousel des avis** (« Leurs retours sur mon travail ») façon « coverflow » :
   la carte du centre est mise en avant, ses voisines sont réduites et coupées par
   les bords de l'écran. Flèches, points, clic sur une carte de côté, glisser au

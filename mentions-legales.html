@@ -41,6 +41,43 @@
     </div>
   </header>
 
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+    <span class="burger__lines" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <div class="menu__inner">
+      <nav class="menu__nav" aria-label="Menu principal">
+        <ol class="menu__list">
+          <li class="menu__item menu__item--1">
+            <a class="menu__link" href="index.html#accompagnements"><span class="menu__num">01</span><span class="menu__label">Mes accompagnements</span></a>
+          </li>
+          <li class="menu__item menu__item--2">
+            <a class="menu__link" href="index.html#vision"><span class="menu__num">02</span><span class="menu__label">Ce que je défends</span></a>
+          </li>
+          <li class="menu__item menu__item--3">
+            <a class="menu__link" href="index.html#retours"><span class="menu__num">03</span><span class="menu__label">Leurs retours sur mon travail</span></a>
+          </li>
+          <li class="menu__item menu__item--4">
+            <a class="menu__link" href="a-propos.html"><span class="menu__num">04</span><span class="menu__label">Un peu plus sur moi</span></a>
+          </li>
+          <li class="menu__item menu__item--5">
+            <a class="menu__link" href="index.html#rendez-vous"><span class="menu__num">05</span><span class="menu__label">Parlons de ton média <span class="menu__sublabel">(prise de rendez-vous)</span></span></a>
+          </li>
+
+        </ol>
+      </nav>
+      <aside class="menu__aside" aria-label="Contact">
+        <img class="menu__photo" src="assets/img/menu-portrait.jpg" alt="Portrait de Nouha Smaali" width="280" height="280" loading="lazy">
+        <ul class="socials socials--menu" aria-label="Réseaux">
+          <li><a href="https://substack.com/@nouhasmaali" target="_blank" rel="noopener" aria-label="Substack"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 8.24H1.46V5.41h21.08v2.83zM1.46 10.81V24L12 18.11 22.54 24V10.81H1.46zM22.54 0H1.46v2.84h21.08V0z"/></svg></a></li>
+          <li><a href="mailto:hello@nouhasmaali.com" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 6.6A2.6 2.6 0 0 1 4.6 4h14.8A2.6 2.6 0 0 1 22 6.6v.5l-10 6.3L2 7.1zM2 9.5v7.9A2.6 2.6 0 0 0 4.6 20h14.8a2.6 2.6 0 0 0 2.6-2.6V9.5l-10 6.3z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/nouha-smaali/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
   <main id="contenu">
     <section class="legal-page" aria-labelledby="page-title">
       <div class="container">

@@ -62,7 +62,7 @@
 /* ---------- Reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
-html { font-size: 92%; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html { font-size: 92%; -webkit-text-size-adjust: 100%; scroll-behavior: auto; }
 body {
   background: var(--paper);
   color: var(--ink);
@@ -343,6 +343,7 @@ section[id] { scroll-margin-top: 24px; }
   box-shadow: 0 8px 20px rgba(30, 59, 39, 0.08);
   transition: transform 0.25s var(--ease), background 0.25s, color 0.25s;
 }
+.menu-open .page-close { display: none; }
 .page-close:hover, .page-close:focus-visible {
   transform: translate(-2px, -2px);
   background: var(--ink);
@@ -433,6 +434,16 @@ section[id] { scroll-margin-top: 24px; }
   letter-spacing: -0.015em;
   transition: color 0.3s, transform 0.5s var(--ease);
   display: inline-block;
+}
+.menu__sublabel {
+  display: block;
+  margin-top: 0.35em;
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 0.52em, 1.4rem);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  white-space: normal;
 }
 .menu__link:hover .menu__label, .menu__link:focus-visible .menu__label,
 .menu__link:hover .menu__num, .menu__link:focus-visible .menu__num { color: var(--accent); }
@@ -1606,6 +1617,7 @@ section[id] { scroll-margin-top: 24px; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .story__block--work .story__left-photo {
+  width: 120%;
   max-width: none;
   align-self: center;
   margin-bottom: 0;
@@ -1639,10 +1651,47 @@ section[id] { scroll-margin-top: 24px; }
   left: calc((100vw - 100cqw) / 2);
 }
 @media (min-width: 901px) {
-  .story__block--change { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .story__block--change .story__change-photo { width: 125%; }
-  .story__block.story__block--social { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .story__block--social .story__left-photo { width: 110%; }
+  .story-sections { container-type: inline-size; }
+  .story__block.story__block--finance {
+    width: calc(100vw - 2 * clamp(16px, 2vw, 32px));
+    padding-top: clamp(24px, 3vw, 40px);
+    justify-self: center;
+    grid-template-columns: clamp(264px, 27.5vw, 462px) minmax(0, 1fr);
+    column-gap: clamp(24px, 3vw, 48px);
+  }
+  .story__finance-copy { align-self: start; position: relative; top: clamp(24px, 2.5vw, 40px); }
+  .story__finance-photo { max-width: 462px; }
+  .story__block.story__block--change {
+    grid-column: 1 / -1;
+    width: calc(100vw - 2 * clamp(24px, 3vw, 56px));
+    justify-self: center;
+    grid-template-columns: minmax(0, 1fr) clamp(360px, 46vw, 700px);
+    column-gap: clamp(24px, 3vw, 48px);
+  }
+  .story__block--change > div { align-self: start; padding-left: clamp(16px, 2vw, 28px); }
+  .story__block--change .story__change-photo {
+    position: static;
+    width: 100%;
+    max-width: 700px;
+  }
+  .story__block.story__block--social {
+    grid-column: 1 / -1;
+    width: calc(100vw - 2 * clamp(24px, 3vw, 56px));
+    justify-self: center;
+    grid-template-columns: clamp(320px, 40vw, 560px) minmax(0, 1fr);
+    column-gap: clamp(24px, 3vw, 48px);
+  }
+  .story__block--social .story__photo-copy { align-self: start; position: relative; right: clamp(30px, 10vw, 40px); }
+  .story__block.story__block--social .story__left-photo {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+  }
+  .story__block--work .story__left-photo {
+    justify-self: center;
+    /* Balance the gaps between the page edge, the image and the text. */
+    margin-left: calc(100% - 50cqw + clamp(24px, 4vw, 56px) * 1.5);
+  }
 }
 .story__block--social .story__left-photo {
   position: relative;
@@ -1688,19 +1737,6 @@ section[id] { scroll-margin-top: 24px; }
 .about-page-title__line--3 { align-self: flex-end; margin-top: 0; margin-left: 0; line-height: 1; }
 .title-punctuation { margin-left: 0.08em; }
 .story__block--child { --story-padding: clamp(24px, 4vw, 48px); }
-@media (max-width: 900px) {
-  .story__block--child > div { grid-row: 2; }
-  .story__block--child .story__child-photo {
-    grid-row: 1;
-    justify-self: center;
-    align-self: start;
-    width: auto;
-    max-width: 100%;
-    max-height: min(38svh, 320px);
-    margin-bottom: 0;
-    border-radius: var(--radius);
-  }
-}
 
 /* ==========================================================================
    Responsive
