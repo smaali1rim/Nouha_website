@@ -34,7 +34,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Menu plein écran
+     Menu latéral
      ------------------------------------------------------------------ */
   var burger = document.querySelector(".burger");
   var menu = document.getElementById("menu");
@@ -52,6 +52,7 @@
     root.classList.add("menu-open");
     menu.removeAttribute("inert");
     menu.setAttribute("aria-hidden", "false");
+    menu.scrollTop = 0;
     burger.setAttribute("aria-expanded", "true");
     burger.setAttribute("aria-label", "Fermer le menu");
     var first = menu.querySelector(".menu__link");
@@ -72,6 +73,13 @@
       if (root.classList.contains("menu-open")) closeMenu();
       else openMenu();
     });
+
+    document.addEventListener("click", function (e) {
+      if (!root.classList.contains("menu-open") || menu.contains(e.target) || burger.contains(e.target)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      closeMenu();
+    }, true);
 
     document.addEventListener("keydown", function (e) {
       if (!root.classList.contains("menu-open")) return;

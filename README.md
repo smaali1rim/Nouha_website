@@ -45,7 +45,7 @@ Les couleurs sont définies en variables CSS en haut de `assets/css/style.css`
   (pause au survol, au clavier et hors écran). Pour ajouter un avis : copie un
   bloc `.carousel__slide` dans `index.html` et mets à jour les `aria-label`
   (« 1 sur 6 »…) — les points se créent tout seuls.
-- **Menu burger** plein écran (Échap pour fermer, navigation clavier).
+- **Menu burger** latéral, avec la page visible à côté (Échap ou clic à l'extérieur pour fermer, navigation clavier).
 - **Apparitions au scroll** : le contenu reste visible par défaut. La classe
   `reveal-ready` n'active les animations qu'une fois l'observateur initialisé ;
   un script absent ou une initialisation défaillante ne masque pas les textes.
