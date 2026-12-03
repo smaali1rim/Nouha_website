@@ -1248,6 +1248,10 @@ section[id] { scroll-margin-top: 24px; }
   line-height: 1;
   letter-spacing: -0.02em;
 }
+.about__cta .big-link {
+  font-family: var(--font-editorial);
+  font-weight: 500;
+}
 .big-link__arrow {
   display: grid;
   place-items: center;
@@ -1532,7 +1536,7 @@ section[id] { scroll-margin-top: 24px; }
   row-gap: 0;
 }
 .story__block {
-  --story-padding: clamp(64px, 8vw, 120px);
+  --story-padding: clamp(32px, 4vw, 56px);
   --story-bg: var(--cream);
   --story-ink: var(--forest);
   --story-body: var(--slate);
@@ -1577,6 +1581,7 @@ section[id] { scroll-margin-top: 24px; }
   --story-accent: var(--butter);
 }
 .story__block--social {
+  --social-photo-size: 450px;
   --story-bg: var(--terracotta);
   --story-ink: var(--cream);
   --story-body: var(--cream);
@@ -1617,6 +1622,8 @@ section[id] { scroll-margin-top: 24px; }
 }
 .story__finance-copy,
 .story__photo-copy { grid-column: 2; grid-row: 1; }
+.story__finance-copy,
+.story__block--social .story__photo-copy { max-width: 72ch; }
 .story__child-photo,
 .story__change-photo,
 .story__finance-photo,
@@ -1670,15 +1677,10 @@ section[id] { scroll-margin-top: 24px; }
     grid-column: 1 / -1;
     width: calc(100vw - 2 * clamp(24px, 3vw, 56px));
     justify-self: center;
-    grid-template-columns: clamp(320px, 40vw, 560px) minmax(0, 1fr);
+    grid-template-columns: min(40%, var(--social-photo-size)) minmax(0, 1fr);
     column-gap: clamp(24px, 3vw, 48px);
   }
   .story__block--social .story__photo-copy { align-self: start; position: relative; right: clamp(30px, 10vw, 40px); }
-  .story__block.story__block--social .story__left-photo {
-    position: relative;
-    width: 100%;
-    max-width: 560px;
-  }
   .story__block--work .story__left-photo {
     justify-self: center;
     /* Balance the gaps between the page edge, the image and the text. */
@@ -1687,7 +1689,7 @@ section[id] { scroll-margin-top: 24px; }
 }
 .story__block--social .story__left-photo {
   position: relative;
-  max-width: 510px;
+  max-width: var(--social-photo-size);
   right: calc((100vw - 100cqw) / 2 + 12px);
 }
 .story__block h2 {
@@ -1862,7 +1864,7 @@ main p {
    ========================================================================== */
 .offer__lede {
   font-family: var(--font-editorial);
-  font-style: italic;
+  font-style: normal;
   font-size: clamp(1.05rem, 0.4vw + 0.95rem, 1.25rem);
   line-height: 1.4;
   margin-bottom: 16px;
@@ -2195,6 +2197,7 @@ main > section:first-child { padding-bottom: calc(var(--sheet-r) + clamp(20px, 2
 .offer-page .page-hero__title--long { font-size: calc(clamp(2.4rem, 5.2vw, 5.4rem) * 0.92); }
 .offer-page .section { padding-block: var(--space-section); }
 .offer-page .detail-head { margin-bottom: clamp(28px, 3.6vw, 48px); }
+.offer-page [aria-labelledby="rollout-title"] .detail-head { margin-bottom: 15px; }
 .offer-page .detail-head .section-title,
 .offer-page .split__aside .section-title { font-size: calc(clamp(2.2rem, 4.4vw, 4.2rem) * 0.92); margin-top: 0; }
 .offer-page .benefits-lead { font-size: clamp(0.9rem, 0.8vw + 0.9rem, 1.1rem); }
